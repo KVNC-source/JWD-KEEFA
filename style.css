@@ -1,0 +1,51 @@
+/*
+ * File CSS Kustom untuk Proyek Anda
+ * Gunakan ini untuk menimpa (override) atau menambahkan
+ * gaya kustom di atas Bootstrap.
+ */
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+:root {
+  --bs-primary: #dc3545; /* Merah */
+  --bs-primary-rgb: 220, 53, 69;
+}
+
+.nav-link.rounded {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Gaya untuk tautan navigasi utama saat aktif */
+.nav-link.active {
+  background-color: #f1f1f1 !important; /* Warna abu-abu terang */
+  color: var(--bs-primary) !important; /* Warna merah */
+  font-weight: bold;
+}
+
+/* Gaya untuk tautan navigasi sidebar saat dihover */
+.sidebar-container .nav-link:hover {
+  background-color: #f1f1f1;
+}
+
+/* Kustomisasi untuk tampilan yang lebih dekat dengan gambar */
+.sidebar-container {
+  border-right: 1px solid #dee2e6;
+}
+
+.main-content-header h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #495057;
+  /* Anda bisa meniru efek bayangan teks dari gambar */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.col-md-3,
+.col-md-9 {
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem;
+}
